@@ -2,6 +2,8 @@
 
 ## Status of This Document
 
+**Note:** this draft was written by Claude, an AI model from Anthropic, working with Ed Summers, from a reading of the wabac.js prototype's code. It has not yet been reviewed by the prototype's author.
+
 This document is a draft of a potential specification. It has no official standing of any kind and does not represent the support or consensus of any standards organization.
 
 It describes a format prototyped in wabac.js (the `wacz-index-work` branch), so that it can be discussed and implemented elsewhere. Where the prototype and this document differ, or where the prototype leaves a choice open, the difference is listed under [Open Questions](#open-questions).
