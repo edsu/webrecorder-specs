@@ -1,0 +1,70 @@
+{
+  "specStatus": "DRAFT",
+  "respec_js": "../../assets/js/respec-webrecorder.js",
+  "publishDate": "2026-12-20",
+  "license": "cc-by",
+  "thisVersion": "https://specs.webrecorder.net/wacz-page-index/latest/",
+  "latestVersion": "https://specs.webrecorder.net/wacz-page-index/latest/",
+  "shortName": "wacz-page-index",
+  "group": {
+    "name": "WACZ Editors",
+    "url": "https://webrecorder.net"
+  },
+  "includePermalinks": true,
+  "authors": [],
+  "editors": [
+    {
+      "name": "Ed Summers",
+      "url": "https://github.com/edsu"
+    }
+  ],
+  "otherLinks": [
+    {
+      "key": "Repository",
+      "data": [
+        {
+          "value": "Github",
+          "href": "https://github.com/webrecorder/specs"
+        },
+        {
+          "value": "Issues",
+          "href": "https://github.com/webrecorder/specs/issues"
+        },
+        {
+          "value": "Commits",
+          "href": "https://github.com/webrecorder/specs/commits"
+        }
+      ]
+    }
+  ],
+  "maxTocLevel": 3,
+  "logos": [
+    {
+      "src": "../../assets/images/webrecorder-icon-color.svg",
+      "alt": "Webrecorder Logo",
+      "height": 75
+    }
+  ],
+  "localBiblio": {
+    "CDXJ": {
+      "title": "Crawl Index JSON (CDXJ)",
+      "publisher": "Webrecorder",
+      "href": "https://specs.webrecorder.net/cdxj/latest/"
+    },
+    "MULTI-WACZ": {
+      "title": "MultiWACZ (draft)",
+      "publisher": "Webrecorder",
+      "href": "https://github.com/webrecorder/specs/blob/multi-wacz/multi-wacz/0.1.0/index.html"
+    },
+    "PYWB-ZIPNUM": {
+      "title": "pywb Indexing: ZipNum Sharded Index",
+      "publisher": "Webrecorder",
+      "href": "https://pywb.readthedocs.io/en/latest/manual/indexing.html#zipnum-sharded-index"
+    }
+  },
+  "lint": {
+    "privsec-section": false,
+    "no-http-props": false,
+    "no-headingless-sections": false
+  }
+}
